@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JobSaarthi | Govt, Private & International Jobs, Mock Tests & Study Portal</title>
+  <meta name="description" content="JobSaarthi - All-in-One Employment & Career Portal for Government Jobs, Private Jobs, International Careers, Admit Cards, Results, Study Materials, Mock Tests & Course Roadmaps." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Google JobPosting Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "WebSite",
+    "name": "JobSaarthi",
+    "url": "https://jobsaarthi.example.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://jobsaarthi.example.com/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>🇮🇳 India's All-in-One Career, Exam & Learning Platform</span>
+      <div class="top-links">
+        <a href="#admit-cards" data-nav="exams">Admit Cards</a>
+        <a href="#results" data-nav="exams">Results</a>
+        <a href="#answer-keys" data-nav="exams">Answer Keys</a>
+        <button id="openAdminBtn" class="btn-link-sm">⚙️ Admin Panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" data-nav="home">
+        <div class="brand-icon">JS</div>
+        <div>
+          <span class="brand-name">JobSaarthi</span>
+          <small class="brand-tagline">Your Career & Learning Partner</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#jobs" class="nav-link" data-nav="jobs">Jobs</a>
+        <a href="#exams" class="nav-link" data-nav="exams">Admit Card & Results</a>
+        <a href="#materials" class="nav-link" data-nav="materials">Study Materials</a>
+        <a href="#mock-tests" class="nav-link" data-nav="mock-tests">Mock Tests</a>
+        <a href="#roadmaps" class="nav-link" data-nav="roadmaps">Roadmaps</a>
+        <a href="#images" class="nav-link" data-nav="images">Image Library</a>
+        <a href="#blogs" class="nav-link" data-nav="blogs">Blogs</a>
+      </nav>
+
+      <div class="header-actions" id="authArea">
+        <button class="btn btn-outline" id="loginModalBtn">Login / Register</button>
+        <button class="btn btn-primary" id="dashboardNavBtn" style="display:none;">My Dashboard</button>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="appContainer">
+    <!-- VIEW: HOME -->
+    <section id="view-home" class="view-section active">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="container">
+          <div class="hero-badge">🚀 6 Modules • 1 Unified Career Ecosystem</div>
+          <h1>Find Government, Private & International Jobs. Master Any Exam.</h1>
+          <p>Access verified Sarkari notifications, global tech & corporate openings, free PDF notes, CBT mock tests, and structured career roadmaps.</p>
+          
+          <!-- Global Search -->
+          <form id="globalSearchForm" class="search-box">
+            <input type="text" id="globalSearchInput" placeholder="Search jobs, exams, Physics notes, SSC mock tests, roadmaps..." />
+            <select id="globalSearchModule">
+              <option value="all">All Modules</option>
+              <option value="jobs">Jobs</option>
+              <option value="materials">Study Materials</option>
+              <option value="tests">Mock Tests</option>
+              <option value="roadmaps">Roadmaps</option>
+              <option value="blogs">Blogs</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+
+          <!-- Quick Sarkari Pills -->
+          <div class="quick-pills">
+            <button class="pill" data-nav="jobs" data-filter="Govt">🏛️ Central & State Govt</button>
+            <button class="pill" data-nav="jobs" data-filter="Private">🏢 Private & WFH</button>
+            <button class="pill" data-nav="jobs" data-filter="International">✈️ Jobs Abroad (UAE/EU/US)</button>
+            <button class="pill" data-nav="exams">🎫 Admit Cards</button>
+            <button class="pill" data-nav="exams">🏆 Exam Results</button>
+            <button class="pill" data-nav="mock-tests">⏱️ Live Mock Tests</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Core Service Modules -->
+      <div class="container section-block">
+        <div class="section-header">
+          <h2>Explore All Six Platform Modules</h2>
+          <p>Everything you need from exam preparation to job placement</p>
+        </div>
+        <div class="modules-grid">
+          <div class="module-card" data-nav="jobs">
+            <div class="module-icon blue">💼</div>
+            <h3>01. Job Search Portal</h3>
+            <p>Central, State, SSC, Railway, Private IT & International jobs with verified links.</p>
+            <span class="module-link">Browse Jobs →</span>
+          </div>
+          <div class="module-card" data-nav="materials">
+            <div class="module-icon indigo">📚</div>
+            <h3>02. Study Materials</h3>
+            <p>Chapter-wise PDF notes for Physics, Chemistry, Maths, CS & Competitive Exams.</p>
+            <span class="module-link">Download Notes →</span>
+          </div>
+          <div class="module-card" data-nav="mock-tests">
+            <div class="module-icon emerald">⏱️</div>
+            <h3>03. Online Mock Tests</h3>
+            <p>Real CBT interface with countdown timer, negative marking & instant analytics.</p>
+            <span class="module-link">Attempt Test →</span>
+          </div>
+          <div class="module-card" data-nav="roadmaps">
+            <div class="module-icon amber">🗺️</div>
+            <h3>04. Course Roadmaps</h3>
+            <p>Step-by-step learning paths for Web Dev, Data Science, AI & Govt Exams.</p>
+            <span class="module-link">Start Learning →</span>
+          </div>
+          <div class="module-card" data-nav="images">
+            <div class="module-icon cyan">🖼️</div>
+            <h3>05. Image Library</h3>
+            <p>High-resolution science diagrams, formula charts & career infographics.</p>
+            <span class="module-link">View Gallery →</span>
+          </div>
+          <div class="module-card" data-nav="blogs">
+            <div class="module-icon rose">📰</div>
+            <h3>06. Career Blogs</h3>
+            <p>Exam strategies, recruitment news, resume guides & tech insights.</p>
+            <span class="module-link">Read Articles →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SarkariExam Style 3-Column Board (Results, Admit Cards, Latest Jobs) -->
+      <div class="container section-block">
+        <div class="sarkari-board">
+          <div class="board-col">
+            <div class="board-header bg-navy">Latest Govt & Private Jobs</div>
+            <ul class="board-list" id="homeJobsList"></ul>
+            <button class="board-footer-btn" data-nav="jobs">View All Jobs</button>
+          </div>
+          <div class="board-col">
+            <div class="board-header bg-blue">Latest Admit Cards</div>
+            <ul class="board-list" id="homeAdmitList"></ul>
+            <button class="board-footer-btn" data-nav="exams">View All Admit Cards</button>
+          </div>
+          <div class="board-col">
+            <div class="board-header bg-teal">Latest Exam Results & Keys</div>
+            <ul class="board-list" id="homeResultList"></ul>
+            <button class="board-footer-btn" data-nav="exams">View All Results</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Mock Tests & Roadmaps Preview -->
+      <div class="container section-block">
+        <div class="section-header flex-between">
+          <div>
+            <h2>Popular Mock Tests & Career Roadmaps</h2>
+            <p>Practice with real exam patterns or follow structured skill tracks</p>
+          </div>
+          <button class="btn btn-outline" data-nav="mock-tests">Explore All Tests</button>
+        </div>
+        <div class="cards-grid-3" id="homeTestsPreview"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: JOBS PORTAL -->
+    <section id="view-jobs" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>All-in-One Job Portal</h1>
+          <p>Government, Private & International Opportunities with Official Verification</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div class="filter-bar">
+          <input type="text" id="jobSearchInput" placeholder="Filter by title, department, or skill..." />
+          <select id="jobCategoryFilter">
+            <option value="ALL">All Categories</option>
+            <option value="Govt">Government Jobs</option>
+            <option value="Private">Private Jobs</option>
+            <option value="International">International Jobs</option>
+          </select>
+          <select id="jobQualFilter">
+            <option value="ALL">All Qualifications</option>
+            <option value="10th/12th">10th / 12th Pass</option>
+            <option value="Graduate">Graduate</option>
+            <option value="B.Tech/IT">B.Tech / IT / Diploma</option>
+          </select>
+          <select id="jobLocFilter">
+            <option value="ALL">All Locations</option>
+            <option value="All India">All India</option>
+            <option value="Bihar">Bihar / Patna</option>
+            <option value="Remote">Work From Home</option>
+            <option value="Abroad">International (UAE/Europe/US)</option>
+          </select>
+        </div>
+        <div class="safety-notice">
+          🛡️ <strong>Job Safety Advisory:</strong> JobSaarthi verifies official recruitment domains. Never pay money to third-party agents for government or private job offers.
+        </div>
+        <div id="jobsListContainer" class="jobs-grid"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: ADMIT CARDS, RESULTS & ANSWER KEYS -->
+    <section id="view-exams" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Examination Updates</h1>
+          <p>Direct Official Links for Admit Cards, Merit Lists, Results & Answer Keys</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div class="tabs-bar">
+          <button class="tab-btn active" data-exam-tab="all">All Updates</button>
+          <button class="tab-btn" data-exam-tab="Admit Card">Admit Cards</button>
+          <button class="tab-btn" data-exam-tab="Result">Exam Results</button>
+          <button class="tab-btn" data-exam-tab="Answer Key">Answer Keys</button>
+        </div>
+        <div id="examUpdatesContainer" class="cards-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: STUDY MATERIALS -->
+    <section id="view-materials" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Study Materials & PDF Library</h1>
+          <p>Structured Notes for School, Science, Graduation & Competitive Examinations</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div class="filter-bar">
+          <select id="materialSubjectFilter">
+            <option value="ALL">All Subjects</option>
+            <option value="Chemistry">Chemistry</option>
+            <option value="Physics">Physics</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="General Studies">Competitive GS / GK</option>
+          </select>
+          <select id="materialAccessFilter">
+            <option value="ALL">All Access Levels</option>
+            <option value="Free">Free Resources</option>
+            <option value="Premium">Premium Notes</option>
+          </select>
+        </div>
+        <div id="materialsContainer" class="cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: ONLINE MOCK TESTS -->
+    <section id="view-mock-tests" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Online CBT Mock Test Engine</h1>
+          <p>Practice SSC, Railway, Banking & Technical Exams with Real-Time Scoring</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <!-- Test Selection List -->
+        <div id="testListWrapper">
+          <div id="mockTestsContainer" class="cards-grid-3"></div>
+        </div>
+
+        <!-- Active CBT Test Interface -->
+        <div id="activeTestRunner" class="test-runner-box" style="display:none;">
+          <div class="test-topbar">
+            <div>
+              <h3 id="runnerTestTitle">Mock Test</h3>
+              <span id="runnerQuestionCounter">Question 1 of 5</span>
+            </div>
+            <div class="timer-badge" id="runnerTimer">⏱️ 10:00</div>
+          </div>
+
+          <div class="test-body-grid">
+            <div class="question-pane">
+              <p class="question-text" id="runnerQuestionText"></p>
+              <div class="options-list" id="runnerOptionsList"></div>
+              <div class="test-controls">
+                <button class="btn btn-outline" id="prevQuestionBtn">← Previous</button>
+                <button class="btn btn-warning" id="markReviewBtn">Mark for Review</button>
+                <button class="btn btn-outline" id="nextQuestionBtn">Next →</button>
+                <button class="btn btn-success" id="submitTestBtn">Submit Exam</button>
+              </div>
+            </div>
+            <div class="palette-pane">
+              <h4>Question Palette</h4>
+              <div class="palette-grid" id="questionPalette"></div>
+              <div class="palette-legend">
+                <span><i class="dot answered"></i> Answered</span>
+                <span><i class="dot review"></i> Marked</span>
+                <span><i class="dot unvisited"></i> Pending</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Test Result Analytics -->
+        <div id="testResultSummary" class="result-card-box" style="display:none;"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: COURSE ROADMAPS -->
+    <section id="view-roadmaps" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Structured Course Roadmaps</h1>
+          <p>Step-by-Step Career Paths with Interactive Milestone Tracking</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div id="roadmapsContainer" class="cards-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: EDUCATIONAL IMAGE LIBRARY -->
+    <section id="view-images" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Educational Image & Diagram Library</h1>
+          <p>Verified Vector Diagrams, Formula Sheets & Infographics for Students</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div id="imagesContainer" class="cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: BLOGS -->
+    <section id="view-blogs" class="view-section">
+      <div class="page-banner">
+        <div class="container">
+          <h1>Career & Exam Preparation Blogs</h1>
+          <p>Latest Recruitment Analysis, Study Tips & Technology Guides</p>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div id="blogsContainer" class="cards-grid-3"></div>
+      </div>
+    </section>
+
+    <!-- VIEW: USER DASHBOARD -->
+    <section id="view-dashboard" class="view-section">
+      <div class="page-banner">
+        <div class="container flex-between">
+          <div>
+            <h1 id="dashUserName">Student Dashboard</h1>
+            <p id="dashUserMeta">Manage your saved jobs, test analytics, and roadmap progress</p>
+          </div>
+          <div class="dash-actions">
+            <span class="membership-badge" id="dashPlanBadge">Free Member</span>
+            <button class="btn btn-warning" id="upgradePremiumBtn">⭐ Upgrade to Premium</button>
+            <button class="btn btn-outline-light" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3 id="statSavedJobs">0</h3>
+            <p>Saved Jobs</p>
+          </div>
+          <div class="stat-card">
+            <h3 id="statTestsTaken">0</h3>
+            <p>Mock Tests Completed</p>
+          </div>
+          <div class="stat-card">
+            <h3 id="statRoadmapSteps">0</h3>
+            <p>Roadmap Milestones Done</p>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel-box">
+            <h3>📌 Bookmarked Jobs</h3>
+            <div id="dashSavedJobsList"></div>
+          </div>
+          <div class="panel-box">
+            <h3>📊 Recent Mock Test History</h3>
+            <div id="dashTestHistoryList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: CENTRAL ADMIN PANEL -->
+    <section id="view-admin" class="view-section">
+      <div class="page-banner bg-dark">
+        <div class="container flex-between">
+          <div>
+            <h1>JobSaarthi Central Admin CMS</h1>
+            <p>Publish new Jobs, Admit Cards, Study Materials & manage platform data</p>
+          </div>
+          <button class="btn btn-outline-light" data-nav="home">← Back to Portal</button>
+        </div>
+      </div>
+      <div class="container section-block">
+        <div class="dashboard-grid">
+          <div class="panel-box">
+            <h3>➕ Publish New Job Vacancy</h3>
+            <form id="adminAddJobForm" class="admin-form">
+              <input type="text" id="newJobTitle" placeholder="Job Title (e.g., RRB NTPC Station Master 2026)" required />
+              <div class="form-row">
+                <select id="newJobCategory">
+                  <option value="Govt">Government Job</option>
+                  <option value="Private">Private Job</option>
+                  <option value="International">International Job</option>
+                </select>
+                <input type="text" id="newJobDept" placeholder="Department / Company" required />
+              </div>
+              <div class="form-row">
+                <input type="text" id="newJobQual" placeholder="Qualification (e.g., Graduate)" required />
+                <input type="text" id="newJobVacancies" placeholder="Vacancies (e.g., 3,400 Posts)" required />
+              </div>
+              <div class="form-row">
+                <input type="text" id="newJobLocation" placeholder="Location (e.g., All India / Patna)" required />
+                <input type="date" id="newJobDeadline" required />
+              </div>
+              <input type="url" id="newJobLink" placeholder="Official Application URL (https://...)" required />
+              <button type="submit" class="btn btn-primary">Publish Job Live</button>
+            </form>
+          </div>
+
+          <div class="panel-box">
+            <h3>➕ Publish Admit Card / Exam Result</h3>
+            <form id="adminAddExamForm" class="admin-form">
+              <input type="text" id="newExamTitle" placeholder="Exam Title (e.g., BPSC 71st Prelims Admit Card)" required />
+              <div class="form-row">
+                <select id="newExamType">
+                  <option value="Admit Card">Admit Card</option>
+                  <option value="Result">Exam Result</option>
+                  <option value="Answer Key">Answer Key</option>
+                </select>
+                <input type="text" id="newExamOrg" placeholder="Conducting Body (e.g., BPSC / SSC)" required />
+              </div>
+              <input type="url" id="newExamLink" placeholder="Official Download Link (https://...)" required />
+              <button type="submit" class="btn btn-primary">Publish Update</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Generic Detail Modal -->
+  <div id="detailModal" class="modal-overlay" style="display:none;">
+    <div class="modal-card">
+      <button class="modal-close" id="closeDetailModal">×</button>
+      <div id="detailModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Login / Register Modal -->
+  <div id="authModal" class="modal-overlay" style="display:none;">
+    <div class="modal-card modal-sm">
+      <button class="modal-close" id="closeAuthModal">×</button>
+      <h2>Welcome to JobSaarthi</h2>
+      <p class="muted">One account for Jobs, Saved Notes, Mock Tests & Roadmaps</p>
+      <form id="authForm" class="admin-form">
+        <input type="text" id="authName" placeholder="Full Name" required />
+        <input type="email" id="authEmail" placeholder="Email Address" required />
+        <select id="authInterest">
+          <option value="Government Exams">Focus: Government Exams (SSC/RRB/BPSC)</option>
+          <option value="Private & IT Careers">Focus: Private & Tech Careers</option>
+          <option value="International Jobs">Focus: International Careers</option>
+        </select>
+        <button type="submit" class="btn btn-primary w-100">Continue to Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-name text-white">JobSaarthi</div>
+        <p>Your All-in-One Career, Examination & Learning Partner. Combining Sarkari updates, private & international job boards, study notes, and CBT mock tests.</p>
+      </div>
+      <div>
+        <h4>Quick Modules</h4>
+        <ul>
+          <li><a href="#jobs" data-nav="jobs">Government & Private Jobs</a></li>
+          <li><a href="#exams" data-nav="exams">Admit Cards & Results</a></li>
+          <li><a href="#mock-tests" data-nav="mock-tests">Online Mock Tests</a></li>
+          <li><a href="#roadmaps" data-nav="roadmaps">Course Roadmaps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Information & Safety</h4>
+        <ul>
+          <li>Official Source Verification Policy</li>
+          <li>Anti-Fraud Recruitment Disclaimer</li>
+          <li>Privacy & Terms of Use</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 JobSaarthi Portal. Built for Students, Job Seekers & Professionals.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
